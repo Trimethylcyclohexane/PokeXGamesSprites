@@ -1,0 +1,18 @@
+# lixos do so
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+._*
+
+# lixos de editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# lixos temporarios/logs/backups
+*.tmp
+*.log
+*.bak
